@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Cloud PaaS demo")
+st.title("Cloud PaaS Demo - Updated Version")
 st.write("ứng dụng này dc xay dựng = pu và streamlit")
 name = st.text_input("nhập tên của bạn")
 if name:
